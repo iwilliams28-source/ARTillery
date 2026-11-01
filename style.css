@@ -1,0 +1,28 @@
+H1 {color: aqua;}
+body {
+    background-color: oklab(46.338% -0.01743 -0.24554 / 0.594);
+    font-family: helvetica, sans-serif;
+}
+.top-center {
+    text-align: center;
+    margin-top: 50px;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+app {-ms-layout-grid: auto;}
+div {
+    display: block;
+}
+
+#banner-01 {   
+    text-align: center;
+    margin: 30px auto;
+}
+
+::highlight {
+    background-color: rgb(177, 177, 109);
+}
