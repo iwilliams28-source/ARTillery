@@ -1,7 +1,9 @@
+
 H1 {color: aqua;}
 body {
-    background-color: oklab(46.338% -0.01743 -0.24554 / 0.594);
+    background-color: oklab(97.69099999999999% 0.00093 -0.01093 / 0.594);
     font-family: helvetica, sans-serif;
+    padding: 200px;
 }
 .top-center {
     text-align: center;
@@ -23,6 +25,110 @@ div {
     margin: 30px auto;
 }
 
-::highlight {
+:highlight {
     background-color: rgb(177, 177, 109);
+}
+
+#banner-01 img {
+    max-width: 10%;
+    height: auto;
+}
+
+#banner-01 img {
+    src: url("https://www.zbrushcentral.com/uploads/default/original/4X/4/3/0/430fc3988a3632a42bd544df899bee2bcff2057c.jpeg");
+}        img {
+
+img {
+    max-width: 20%;
+    height: auto;
+}
+
+html {
+    font-size: 16px;
+}
+
+}
+channel-header-title-wrap { 
+  padding: 26px;
+  background-color: #222;
+
+  } 
+
+main { background-color: #222;}
+.small-image {
+    max-width: 3px;
+    height: auto;
+}
+
+.container { 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px; 
+}
+
+.point {
+    color: rgba(127, 185, 100, 0.416);
+    font-size: 60px; 
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align:center; 
+}   
+ul li { 
+    display: inline-block;
+    margin-right: 20px;
+} 
+
+body {
+  background-color: #7889e8;
+  font-family: Arial;
+  color: black;
+}
+
+header {
+  background-color: purple;
+  padding: 20px;
+}
+
+h1 {
+  color: aqua;
+}
+
+nav {
+  background-color: lightblue;
+  padding: 10px;
+}
+
+nav a {
+  margin: 10px;
+}
+
+main {
+  padding: 20px;
+}
+
+aside {
+  background-color: lightblue;
+  padding: 10px;
+}
+
+footer {
+  background-color: purple;
+  color: white;
+  padding: 10px;
+}
+
+.gallery {
+  display: flex;
+  gap: 10px;
+}
+
+.gallery img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
 }
