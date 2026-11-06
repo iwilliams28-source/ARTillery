@@ -1,134 +1,167 @@
 
-H1 {color: aqua;}
-body {
-    background-color: oklab(97.69099999999999% 0.00093 -0.01093 / 0.594);
-    font-family: helvetica, sans-serif;
-    padding: 200px;
-}
-.top-center {
-    text-align: center;
-    margin-top: 50px;
-}
-button {
-    padding: 10px 20px;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-app {-ms-layout-grid: auto;}
-div {
-    display: block;
-}
-
-#banner-01 {   
-    text-align: center;
-    margin: 30px auto;
-}
-
-:highlight {
-    background-color: rgb(177, 177, 109);
-}
-
-#banner-01 img {
-    max-width: 10%;
-    height: auto;
-}
-
-#banner-01 img {
-    src: url("https://www.zbrushcentral.com/uploads/default/original/4X/4/3/0/430fc3988a3632a42bd544df899bee2bcff2057c.jpeg");
-}        img {
-
-img {
-    max-width: 20%;
-    height: auto;
-}
-
 html {
-    font-size: 16px;
+  font-size: 16px;
 }
-
-}
-channel-header-title-wrap { 
-  padding: 26px;
-  background-color: #222;
-
-  } 
-
-main { background-color: #222;}
-.small-image {
-    max-width: 3px;
-    height: auto;
-}
-
-.container { 
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px; 
-}
-
-.point {
-    color: rgba(127, 185, 100, 0.416);
-    font-size: 60px; 
-    text-align: center;
-}
-
-ul {
-    list-style-type: none;
-    padding: 0;
-    margin: 0;
-    text-align:center; 
-}   
-ul li { 
-    display: inline-block;
-    margin-right: 20px;
-} 
 
 body {
-  background-color: #7889e8;
-  font-family: Arial;
-  color: black;
+  background-color: #F2BE8C;
+  font-family: Arial, sans-serif;
+  color: #0F0F0F;
+  margin: 0;
+  padding: 20px;
 }
 
 header {
   background-color: purple;
+  color: white;
   padding: 20px;
+  text-align: center;
 }
 
 h1 {
-  color: aqua;
+  color: white;
 }
 
 nav {
   background-color: lightblue;
   padding: 10px;
+  text-align: center;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  display: inline-block;
+  margin: 5px;
 }
 
 nav a {
-  margin: 10px;
+  color: #0F0F0F;
+  padding: 5px;
+}
+
+nav a:hover {
+  background-color: white;
+  color: black;
+}
+
+nav a:active {
+  background-color: black;
+  color: white;
+}
+
+nav a.current {
+  background-color: black;
+  color: white;
 }
 
 main {
+  background-color: #0F0F0F;
+  color: #F2BE8C;
   padding: 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+#banner-01 {
+  text-align: center;
+  margin: 30px auto;
+}
+
+#banner-01 img {
+  max-width: 100%;
+  height: auto;
+}
+
+.small-image {
+  max-width: 150px;
+  height: auto;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gallery img {
+  width: 150px;
+  max-width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.top-center {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.point {
+  color: #F2BE8C;
+  font-size: 60px;
+  text-align: center;
 }
 
 aside {
   background-color: lightblue;
+  color: #0F0F0F;
   padding: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #F2BE8C;
+  color: #0F0F0F;
+  border: 2px solid #0F0F0F;
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+}
+
+button:active {
+  background-color: black;
+  color: white;
 }
 
 footer {
   background-color: purple;
   color: white;
   padding: 10px;
+  text-align: center;
 }
 
-.gallery {
-  display: flex;
-  gap: 10px;
+video, iframe {
+  max-width: 100%;
 }
 
-.gallery img {
-  width: 150px;
-  height: 150px;
-  object-fit: cover;
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .gallery img {
+    max-width: 100%;
+  }
+
+  ul li {
+    margin: 5px;
+  }
 }
+
