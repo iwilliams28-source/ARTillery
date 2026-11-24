@@ -4,7 +4,7 @@
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8">
-  <title>ARTillery Holy Grail</title>
+  <title>ARTillery "Why I Like Art"</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -12,20 +12,22 @@
 <body>
 
   <header>
-    <h1>ARTillery</h1>
-    <p>Welcome to my art website!</p>
-  </header>
 
-  <nav>
-    <li><a href="index.html">Home Page</a></li>
-<li><a href="Holy-grail.html" class="current">Holy Grail Page</a></li>
-<li><a href="interaction.html">Interaction Page</a></li>
-  </nav>
+        <h1 class="point"> ARTillery</h1> 
+        
+<nav>
+    <ul>
+       <li><a href="index.html" >Home Page</a></li>
+<li><a href="Holy-grail.html" class="current">Why I Like Art</a></li>
+<li><a href="interaction.html">Gallery Page</a></li>
+    </ul> 
+</nav>
+</header>
 
-  <main>
+  <main class="centerall">
 
-    <h1>My Holy Grail Page</h1>
-
+    <h1>"why i like art" Page</h1>
+  
     <h2>About My Website</h2>
 
     <p>
@@ -37,10 +39,14 @@
 
     <p>Here is a picture of art.</p>
 
-    <img src="Screenshot 2026-11-06 123406.png"
-         alt="My artwork"
-         width="250">
 
+    <div class="scale">
+  <img
+    id="artwork"
+    src="Screenshot 2026-11-06 123406.png"
+    alt="My artwork"
+  >
+</div>
     <h3>Things I Like About Art</h3>
 
     <ul>
@@ -56,11 +62,9 @@
 
     <h2>Art Video</h2>
 
-    <p>Watch a video about art.</p>
+    <p>Watch a video about art.</p> 
 
-    <a href="https://www.youtube.com/results?search_query=how+to+draw">
-      Watch Art Videos
-    </a>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/5W3Wj-a_7Vo?si=oXmY4ohVCO53Nq4H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
     <h2>Art Website</h2>
 
@@ -83,6 +87,11 @@
   </main>
 
   <footer>
+    <ul>
+        <li><a href="index.html" alt="ARTillery Interaction Page">Home Page</a></li>
+<li><a href="Holy-grail.html" alt="ARTillery Holy Grail Page">Why I Like Art</a></li>
+        <li><a href="interaction.html" alt="ARTillery Interaction Page">Gallery Page</a></li>
+    </ul>
     <p>ARTillery 2026</p>
     <p>Made for my web design class.</p>
   </footer>
